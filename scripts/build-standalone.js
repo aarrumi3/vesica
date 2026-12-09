@@ -23,4 +23,6 @@ ${body}
 </body></html>`;
 fs.mkdirSync(path.join(root, 'dist'), { recursive: true });
 fs.writeFileSync(path.join(root, 'dist/vesica-standalone.html'), out);
+fs.mkdirSync(path.join(root, 'docs/demo'), { recursive: true });
+fs.writeFileSync(path.join(root, 'docs/demo/index.html'), out);
 console.log('Wrote dist/vesica-standalone.html', (out.length / 1024).toFixed(0) + ' KB');

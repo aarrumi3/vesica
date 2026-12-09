@@ -2,6 +2,8 @@
 
 **Investigate the evidence. Connect the dots. Challenge your conclusions.**
 
+[Live demo](https://aarrumi3.github.io/vesica/demo/) · [Deploy your own](docs/DEPLOY.md) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md)
+
 Vesica is a free, open-source, self-hosted workspace for open-source intelligence (OSINT) investigations. It captures and fingerprints evidence, extracts entities and the relationships sources actually state, maps them in an interactive graph, and supports deductive, inductive and abductive reasoning, with every conclusion traceable to the passage it came from.
 
 It runs as one Node.js process with an embedded SQLite database. There is no build step, no external database and no paid service. AI extraction is optional and uses your own key or a local model.
@@ -26,7 +28,7 @@ docker compose up -d
 
 For a public deployment with HTTPS, see [docs/DEPLOY.md](docs/DEPLOY.md).
 
-**Just want to look?** Download `vesica-standalone.html` from the latest release and open it in any browser. It runs fully offline with a fictional demo case; nothing is uploaded.
+**Just want to look?** Try the live demo at https://aarrumi3.github.io/vesica/demo/ or download [`docs/demo/index.html`](docs/demo/index.html) and open it in any browser. It runs entirely in your browser with a fictional demo case; nothing is uploaded.
 
 A single-file offline version (no server, no accounts, browser storage only) is built with `npm run build:standalone` and written to `dist/vesica-standalone.html`.
 
