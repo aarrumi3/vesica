@@ -1,0 +1,40 @@
+{
+  "name": "vesica",
+  "version": "0.2.0",
+  "description": "Free, open-source OSINT investigation and reasoning workspace",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --watch --env-file-if-exists=.env --disable-warning=ExperimentalWarning server/index.js",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "build:standalone": "node scripts/build-standalone.js"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "cytoscape": "^3.28.1",
+    "exifr": "^7.1.3",
+    "express": "^5.3.0",
+    "linkedom": "^0.18.14",
+    "multer": "^2.5.0",
+    "pdfjs-dist": "^4.10.38",
+    "undici": "^6.29.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "vitest": "^2.1.9"
+  },
+  "license": "AGPL-3.0-or-later",
+  "keywords": [
+    "osint",
+    "investigation",
+    "reasoning",
+    "evidence",
+    "open-source-intelligence"
+  ]
+}
